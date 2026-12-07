@@ -1,0 +1,10 @@
+{
+  "name": "Gym360 Management System",
+  "description": "A comprehensive, full-stack gym management platform featuring member tracking, trainers, billing, MySQL database architecture, and light theme.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
